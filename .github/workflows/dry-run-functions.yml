@@ -78,7 +78,7 @@ jobs:
 
       - name: Dry run deploy to Firebase
         if: github.event_name == 'push'
-        uses: w9jds/firebase-action@5d30251879026556aabf6fdf67a0d3fa5eebb440 # v15.38.1
+        uses: w9jds/firebase-action@e4858a50087e63ea18ef9926e75b70bc1a1cf479 # v15.40.0
         with:
           args: deploy --only functions --dry-run
         env:
