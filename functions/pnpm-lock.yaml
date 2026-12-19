@@ -27,8 +27,8 @@ importers:
         specifier: ^13.10.0
         version: 13.10.0(supports-color@8.1.1)
       firebase-functions:
-        specifier: ^7.4.0
-        version: 7.4.0(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: ^7.4.1
+        version: 7.4.1(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1)
       nanoid:
         specifier: ^6.0.2
         version: 6.0.2
@@ -53,7 +53,7 @@ importers:
         version: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)
       firebase-functions-test:
         specifier: ^4.0.0
-        version: 4.0.0(firebase-admin@13.10.0(supports-color@8.1.1))(firebase-functions@7.4.0(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1))(jest@30.5.2(@types/node@22.20.1)(supports-color@8.1.1))
+        version: 4.0.0(firebase-admin@13.10.0(supports-color@8.1.1))(firebase-functions@7.4.1(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1))(jest@30.5.2(@types/node@22.20.1)(supports-color@8.1.1))
       firebase-tools:
         specifier: ^15.38.1
         version: 15.38.1(@types/node@22.20.1)(supports-color@8.1.1)
@@ -2211,8 +2211,8 @@ packages:
       jest:
         optional: true
 
-  firebase-functions@7.4.0:
-    resolution: {integrity: sha512-jR+c16q1E07dPVqU/sdbIEVEQJYSxjY6BFI+QR5/AvrnII8C6UkJv6fR8LJ+GKmcGUBe7SjO/MnEWLAeOiHWMw==}
+  firebase-functions@7.4.1:
+    resolution: {integrity: sha512-WHe78ZxPHBxxGZ2X9Q8F2G9BVGtnfiGPXe5uas3XQBWpcRp7hGS0KceGYnoXn0Um2aqX1PLXOIy/XWOMlCyG0g==}
     engines: {node: '>=18.0.0'}
     hasBin: true
     peerDependencies:
@@ -7151,17 +7151,17 @@ snapshots:
       - encoding
       - supports-color
 
-  firebase-functions-test@4.0.0(firebase-admin@13.10.0(supports-color@8.1.1))(firebase-functions@7.4.0(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1))(jest@30.5.2(@types/node@22.20.1)(supports-color@8.1.1)):
+  firebase-functions-test@4.0.0(firebase-admin@13.10.0(supports-color@8.1.1))(firebase-functions@7.4.1(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1))(jest@30.5.2(@types/node@22.20.1)(supports-color@8.1.1)):
     dependencies:
       '@types/lodash': 4.17.25
       firebase-admin: 13.10.0(supports-color@8.1.1)
-      firebase-functions: 7.4.0(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1)
+      firebase-functions: 7.4.1(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1)
       lodash: 4.18.1
       ts-deepmerge: 8.0.0
     optionalDependencies:
       jest: 30.5.2(@types/node@22.20.1)(supports-color@8.1.1)
 
-  firebase-functions@7.4.0(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1):
+  firebase-functions@7.4.1(firebase-admin@13.10.0(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@types/cors': 2.8.19
       '@types/express': 5.0.6
