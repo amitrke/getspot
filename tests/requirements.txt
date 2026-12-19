@@ -14,7 +14,7 @@ google-cloud-storage==3.18.1
 
 # gRPC dependencies (pinned for Windows compatibility)
 grpcio==1.86.1
-grpcio-status==1.86.0
+grpcio-status==1.86.1
 
 # Utilities
 python-dotenv==1.2.4      # Environment variable management
