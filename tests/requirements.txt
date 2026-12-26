@@ -9,7 +9,7 @@ pytest-xdist==3.9.0       # Parallel test execution
 
 # Firebase Admin SDK
 firebase-admin==7.8.0
-google-cloud-firestore==2.34.2
+google-cloud-firestore==2.34.3
 google-cloud-storage==3.18.2
 
 # gRPC dependencies (pinned for Windows compatibility)
